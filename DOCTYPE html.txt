@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Piyal Trade Centre</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Google font (optional) -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- Font-awesome for footer icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- =======================
+         HEADER / NAVBAR
+    ======================== -->
+    <header>
+        <div class="container nav-wrapper">
+            <div class="logo">
+                <img src="https://via.placeholder.com/150x50?text=PIYAL+LOGO" alt="Piyal Trade Centre Logo">
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- =======================
+         HOME SECTION
+    ======================== -->
+    <section id="home" class="hero">
+        <div class="hero-text">
+            <h1>Piyal Trade Centre</h1>
+            <p>Your trusted local store – now online</p>
+            <div class="btn-group">
+                <a href="#products" class="btn primary">View Products</a>
+                <a href="#contact" class="btn secondary">Visit Store</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- =======================
+         PRODUCTS SECTION
+    ======================== -->
+    <section id="products" class="products-sec">
+        <div class="container">
+            <h2>Our Products</h2>
+
+            <!-- Filter Bar -->
+            <div class="filter-bar">
+                <label>
+                    Price:
+                    <select id="priceFilter">
+                        <option value="all">All</option>
+                        <option value="0-1000">LKR 0 – 1 000</option>
+                        <option value="1001-5000">LKR 1 001 – 5 000</option>
+                        <option value="5001+">Above LKR 5 000</option>
+                    </select>
+                </label>
+
+                <label>
+                    Availability:
+                    <select id="stockFilter">
+                        <option value="all">All</option>
+                        <option value="instock">In Stock</option>
+                        <option value="limited">Limited</option>
+                        <option value="out">Out of Stock</option>
+                    </select>
+                </label>
+            </div>
+
+            <!-- Product Grid -->
+            <div id="productGrid" class="product-grid">
+                <!-- Cards injected by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- =======================
+         CUSTOMER INTEREST FORM
+    ======================== -->
+    <section id="interest" class="interest-sec">
+        <div class="container">
+            <h2>Let us know what you need</h2>
+            <form id="interestForm">
+                <input type="text" id="custName" placeholder="Your Name" required>
+                <input type="tel" id="custPhone" placeholder="Phone Number" required>
+                <input type="text" id="custProduct" placeholder="Product you are interested in" required>
+                <button type="submit" class="btn primary">Send Interest</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- =======================
+         CONTACT SECTION
+    ======================== -->
+    <section id="contact" class="contact-sec">
+        <div class="container">
+            <h2>Visit Us</h2>
+            <div class="contact-row">
+                <div class="contact-info">
+                    <p><i class="fa-solid fa-location-dot"></i> No. 123, Main Street, Colombo 10, Sri Lanka</p>
+                    <p><i class="fa-solid fa-phone"></i> +94 77 123 4567</p>
+                    <a class="btn whatsapp" href="https://wa.me/94771234567" target="_blank">
+                        <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
+                    </a>
+                </div>
+                <div class="map-wrapper">
+                    <!-- Google Maps embed placeholder -->
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3960.753042781454!2d79.86132431477291!3d6.927703494994659!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNsKwNTUnMzkuNyJOIDc5wrA1Myc1MC4wIkU!5e0!3m2!1sen!2slk!4v1673620356112" allowfullscreen loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =======================
+         FOOTER
+    ======================== -->
+    <footer>
+        <div class="container footer-wrapper">
+            <p>&copy; 2026 Piyal Trade Centre</p>
+            <div class="socials">
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-youtube"></i>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =======================
+         SCRIPTS
+    ======================== -->
+    <script src="script.js"></script>
+</body>
+</html>
